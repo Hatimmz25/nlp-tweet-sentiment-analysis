@@ -80,7 +80,7 @@ The classifier always chooses one of two labels, even for neutral or mixed opini
 
 ## Research archive
 
-The [research report](docs/report.pdf) and [plotting notebook](docs/Plots.ipynb) document earlier experiments. Their results apply only to those experiments.
+The [plotting notebook](docs/Plots.ipynb) visualizes results from earlier experiments.
 
 The [archived scripts](archive/code/) include lexicon-based, classical machine learning, neural network, and ensemble approaches. The [sentiment lexicons](archive/dataset/) are included. Reproducing the experiments requires additional dependencies, updates to legacy APIs and file paths, and external data or model files. The original training corpus, pretrained embeddings, and model weights are absent.
 
